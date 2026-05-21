@@ -1,0 +1,60 @@
+/* Estilos gerais */
+.category-badge {
+    background: #f0f0f1;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    display: inline-block;
+}
+
+.no-image {
+    color: #999;
+    font-style: italic;
+}
+
+/* Estilos para a tabela */
+.wp-list-table .column-actions {
+    width: 100px;
+}
+
+/* Estilos para formulário */
+.form-table textarea {
+    width: 100%;
+    max-width: 500px;
+}
+
+.form-table input[type="text"] {
+    width: 100%;
+    max-width: 300px;
+}
+
+/* Estilos para o datalist */
+.form-table input[list] {
+    background-color: #fff;
+}
+
+.form-table datalist {
+    display: none;
+}
+
+/* Dicas para categorias existentes */
+.form-table .description span {
+    display: inline-block;
+    background: #f0f6fc;
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin-top: 5px;
+}
+
+/* Mensagens de sucesso/erro */
+.notice {
+    margin: 10px 0;
+}
+
+/* Responsividade */
+@media (max-width: 782px) {
+    .form-table textarea,
+    .form-table input[type="text"] {
+        max-width: 100%;
+    }
+}

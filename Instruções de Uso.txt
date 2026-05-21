@@ -1,0 +1,3 @@
+Instruções - Somente Zipar e instalar, tanto o tema como o plugin
+
+Dentro do tema tem o SISTEMADEFOTOS.PHP - Nesse arquivo do tema é possível utilizar o plugin
